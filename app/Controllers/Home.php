@@ -13,4 +13,12 @@ class Home extends BaseController
         }
         return view('home');
     }
+    public function registrationForm()
+    {
+        return view('registrationForm');
+    }
+    public function loginForm()
+    {
+        return view('loginForm');
+    }
 }
