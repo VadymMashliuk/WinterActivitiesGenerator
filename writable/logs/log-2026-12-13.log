@@ -1,3 +1,91 @@
 DEBUG - 2026-12-13 17:40:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
 DEBUG - 2026-12-13 17:40:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
 DEBUG - 2026-12-13 17:41:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-12-13 18:01:42 --> Duplicate entry '0' for key 'winteractivitiesgenerator_ideas.PRIMARY'
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 294.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(294): mysqli->query('INSERT INTO `WinterActivitiesGenerator_ideas` (`users_id`)
+VALUES (0), (0)', 0)
+ 2 SYSTEMPATH/Database/BaseConnection.php(905): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `WinterActivitiesGenerator_ideas` (`users_id`)
+VALUES (0), (0)')
+ 3 SYSTEMPATH/Database/BaseConnection.php(822): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `WinterActivitiesGenerator_ideas` (`users_id`)
+VALUES (0), (0)')
+ 4 SYSTEMPATH/Database/BaseBuilder.php(1852): CodeIgniter\Database\BaseConnection->query('INSERT INTO `WinterActivitiesGenerator_ideas` (`users_id`)
+VALUES (0), (0)', null, false)
+ 5 SYSTEMPATH/Database/BaseBuilder.php(2247): CodeIgniter\Database\BaseBuilder->batchExecute('_insertBatch', 100)
+ 6 SYSTEMPATH/Model.php(384): CodeIgniter\Database\BaseBuilder->insertBatch([...], null, 100)
+ 7 SYSTEMPATH/BaseModel.php(1007): CodeIgniter\Model->doInsertBatch([...], null, 100, false)
+ 8 APPPATH/Controllers/Auth.php(43): CodeIgniter\BaseModel->insertBatch([...])
+ 9 SYSTEMPATH/CodeIgniter.php(974): App\Controllers\Auth->register()
+10 SYSTEMPATH/CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+11 SYSTEMPATH/CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-12-13 18:01:42 --> Error writing to the database
+DEBUG - 2026-12-13 18:01:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-13 18:01:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-13 18:25:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-13 18:25:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-13 18:25:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-13 18:28:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-13 18:28:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-13 18:28:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-13 18:28:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-13 18:28:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-13 18:28:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-13 18:31:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-13 18:31:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-13 18:31:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-13 18:32:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-13 18:32:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-13 18:34:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-13 18:34:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-13 18:34:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-13 18:54:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-12-13 18:54:45 --> Duplicate entry '0' for key 'winteractivitiesgenerator_ideas.PRIMARY'
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 294.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(294): mysqli->query('INSERT INTO `WinterActivitiesGenerator_ideas` (`budget`, `description`, `forWhom`, `users_id`, `whatKindOfWeatherIsSuitable`, `where`)
+VALUES (\'$\',\'bla\',\'For a couple,For friends\',0,\'fdl\',1), (\'$$\',\'blad\',\'For a couple,For friends\',0,\'fddfdfdfjll\',0)', 0)
+ 2 SYSTEMPATH/Database/BaseConnection.php(905): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `WinterActivitiesGenerator_ideas` (`budget`, `description`, `forWhom`, `users_id`, `whatKindOfWeatherIsSuitable`, `where`)
+VALUES (\'$\',\'bla\',\'For a couple,For friends\',0,\'fdl\',1), (\'$$\',\'blad\',\'For a couple,For friends\',0,\'fddfdfdfjll\',0)')
+ 3 SYSTEMPATH/Database/BaseConnection.php(822): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `WinterActivitiesGenerator_ideas` (`budget`, `description`, `forWhom`, `users_id`, `whatKindOfWeatherIsSuitable`, `where`)
+VALUES (\'$\',\'bla\',\'For a couple,For friends\',0,\'fdl\',1), (\'$$\',\'blad\',\'For a couple,For friends\',0,\'fddfdfdfjll\',0)')
+ 4 SYSTEMPATH/Database/BaseBuilder.php(1852): CodeIgniter\Database\BaseConnection->query('INSERT INTO `WinterActivitiesGenerator_ideas` (`budget`, `description`, `forWhom`, `users_id`, `whatKindOfWeatherIsSuitable`, `where`)
+VALUES (\'$\',\'bla\',\'For a couple,For friends\',0,\'fdl\',1), (\'$$\',\'blad\',\'For a couple,For friends\',0,\'fddfdfdfjll\',0)', null, false)
+ 5 SYSTEMPATH/Database/BaseBuilder.php(2247): CodeIgniter\Database\BaseBuilder->batchExecute('_insertBatch', 100)
+ 6 SYSTEMPATH/Model.php(384): CodeIgniter\Database\BaseBuilder->insertBatch([...], null, 100)
+ 7 SYSTEMPATH/BaseModel.php(1007): CodeIgniter\Model->doInsertBatch([...], null, 100, false)
+ 8 APPPATH/Controllers/Auth.php(43): CodeIgniter\BaseModel->insertBatch([...])
+ 9 SYSTEMPATH/CodeIgniter.php(974): App\Controllers\Auth->register()
+10 SYSTEMPATH/CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+11 SYSTEMPATH/CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-12-13 18:54:45 --> Error writing to the database
+DEBUG - 2026-12-13 18:54:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-13 18:54:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-13 18:55:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-12-13 18:55:29 --> Duplicate entry '0' for key 'winteractivitiesgenerator_ideas.PRIMARY'
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 294.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(294): mysqli->query('INSERT INTO `WinterActivitiesGenerator_ideas` (`budget`, `description`, `forWhom`, `users_id`, `whatKindOfWeatherIsSuitable`, `where`)
+VALUES (\'$\',\'bla\',\'For a couple,For friends\',0,\'fdl\',1), (\'$$\',\'blad\',\'For a couple,For friends\',0,\'fddfdfdfjll\',0)', 0)
+ 2 SYSTEMPATH/Database/BaseConnection.php(905): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `WinterActivitiesGenerator_ideas` (`budget`, `description`, `forWhom`, `users_id`, `whatKindOfWeatherIsSuitable`, `where`)
+VALUES (\'$\',\'bla\',\'For a couple,For friends\',0,\'fdl\',1), (\'$$\',\'blad\',\'For a couple,For friends\',0,\'fddfdfdfjll\',0)')
+ 3 SYSTEMPATH/Database/BaseConnection.php(822): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `WinterActivitiesGenerator_ideas` (`budget`, `description`, `forWhom`, `users_id`, `whatKindOfWeatherIsSuitable`, `where`)
+VALUES (\'$\',\'bla\',\'For a couple,For friends\',0,\'fdl\',1), (\'$$\',\'blad\',\'For a couple,For friends\',0,\'fddfdfdfjll\',0)')
+ 4 SYSTEMPATH/Database/BaseBuilder.php(1852): CodeIgniter\Database\BaseConnection->query('INSERT INTO `WinterActivitiesGenerator_ideas` (`budget`, `description`, `forWhom`, `users_id`, `whatKindOfWeatherIsSuitable`, `where`)
+VALUES (\'$\',\'bla\',\'For a couple,For friends\',0,\'fdl\',1), (\'$$\',\'blad\',\'For a couple,For friends\',0,\'fddfdfdfjll\',0)', null, false)
+ 5 SYSTEMPATH/Database/BaseBuilder.php(2247): CodeIgniter\Database\BaseBuilder->batchExecute('_insertBatch', 100)
+ 6 SYSTEMPATH/Model.php(384): CodeIgniter\Database\BaseBuilder->insertBatch([...], null, 100)
+ 7 SYSTEMPATH/BaseModel.php(1007): CodeIgniter\Model->doInsertBatch([...], null, 100, false)
+ 8 APPPATH/Controllers/Auth.php(43): CodeIgniter\BaseModel->insertBatch([...])
+ 9 SYSTEMPATH/CodeIgniter.php(974): App\Controllers\Auth->register()
+10 SYSTEMPATH/CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+11 SYSTEMPATH/CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-12-13 18:55:29 --> Error writing to the database
+DEBUG - 2026-12-13 18:55:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-13 18:55:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.

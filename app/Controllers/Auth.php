@@ -20,7 +20,7 @@ class Auth extends BaseController
         $rules =
         [
             'username' => 'required|min_length[3]|max_length[50]',
-            'password' => 'required|min_length[8]|',
+            'password' => 'required|min_length[8]',
         ];
         if (!$this->validate($rules))
         {
@@ -40,9 +40,33 @@ class Auth extends BaseController
                 'isActive' => 1
             ]);
             $userId = $db->insertID();
+            //In the "where" column, a value "0" indicates that the winter activity should take place indoors, while "1" indicates that it should take place outdoors
+            //In the "budget" column, the varying dollar amounts represent the cost of the winter activity
             $ideaModel->insertBatch([
-                ['users_id' => $userId],
-                ['users_id' => $userId]
+                [
+                    'description' => 'Make homemade pizza together (knead the dough, prepare a quick sauce, get the toppings and oven ready, assemble the pizza, and bake it)',
+                    'where' => 0,
+                    'budget' => '$$',
+                    'whatKindOfWeatherIsSuitable' => 'Any',
+                    'forWhom' => 'For a couple,For friends,For the family',
+                    'users_id' => $userId,
+                ],
+                [
+                    'description' => 'Host a board game night (select games, prepare food and drinks, set the atmosphere, and handle the organization)',
+                    'where' => 0,
+                    'budget' => '$$',
+                    'whatKindOfWeatherIsSuitable' => 'Any',
+                    'forWhom' => 'For a couple,For friends,For the family',
+                    'users_id' => $userId,
+                ],
+                [
+                    'description' => 'Watch a Christmas movie marathon (for example, "Home Alone", "The Grinch", "The Christmas Chronicles", "The Holiday", "Love Actually", "Holidate", "Klaus", "The Polar Express", "A Christmas Carol")',
+                    'where' => 0,
+                    'budget' => '$$',
+                    'whatKindOfWeatherIsSuitable' => 'Snow, rain, frost',
+                    'forWhom' => 'For a couple,For friends,For the family',
+                    'users_id' => $userId,
+                ],
             ]);
             if ($db->transStatus() === false)
             {
