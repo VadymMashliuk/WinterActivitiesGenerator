@@ -67,6 +67,14 @@ class Auth extends BaseController
                     'forWhom' => 'For a couple,For friends,For the family',
                     'users_id' => $userId,
                 ],
+                [
+                    'description' => 'Bake gingerbread cookies (prepare wheat flour, butter, sugar, honey, an egg, baking soda, and spices; mix the base; add the dry ingredients; chill; cut out shapes; and bake)',
+                    'where' => 0,
+                    'budget' => '$$',
+                    'whatKindOfWeatherIsSuitable' => 'Any',
+                    'forWhom' => 'For a couple,For friends,For the family',
+                    'users_id' => $userId,
+                ],
             ]);
             if ($db->transStatus() === false)
             {
