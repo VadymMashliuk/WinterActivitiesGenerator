@@ -203,6 +203,30 @@ class Auth extends BaseController
                     'forWhom' => 'For a couple,For friends,For the family',
                     'users_id' => $userId,
                 ],
+                [
+                    'description' => 'Go to the cinema (popcorn and drinks at the cinema concession stand cost more than at regular shops, which might be nearby)',
+                    'where' => 1,
+                    'budget' => '$$',
+                    'whatKindOfWeatherIsSuitable' => 'Any',
+                    'forWhom' => 'For a couple,For friends,For the family',
+                    'users_id' => $userId,
+                ],
+                [
+                    'description' => 'Go bowling (book a spot in advance; wear clean socks; and if children are playing, ask beforehand to have the automatic lane bumpers activated so the ball doesnt roll into the gutter)',
+                    'where' => 1,
+                    'budget' => '$$',
+                    'whatKindOfWeatherIsSuitable' => 'Any',
+                    'forWhom' => 'For a couple,For friends,For the family',
+                    'users_id' => $userId,
+                ],
+                [
+                    'description' => 'Go to an aquapark (some aquaparks have a sauna area where visitors must be undressed and wrapped in a sheet provided to them)',
+                    'where' => 1,
+                    'budget' => '$$$',
+                    'whatKindOfWeatherIsSuitable' => 'Any',
+                    'forWhom' => 'For a couple,For friends,For the family',
+                    'users_id' => $userId,
+                ],
             ]);
             if ($db->transStatus() === false)
             {
