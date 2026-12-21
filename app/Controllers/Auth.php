@@ -331,6 +331,22 @@ class Auth extends BaseController
                     'forWhom' => 'For a couple,For friends,For the family',
                     'users_id' => $userId,
                 ],
+                [
+                    'description' => 'Organize a scavenger hunt for the citys winter decorations (set up a photo bingo game - the first person to find and photograph 5 specific required items while out for walk wins)',
+                    'where' => 1,
+                    'budget' => '$$',
+                    'whatKindOfWeatherIsSuitable' => 'Snow, no precipitation',
+                    'forWhom' => 'For a couple,For friends,For the family',
+                    'users_id' => $userId,
+                ],
+                [
+                    'description' => 'Make a bird feeder (create an eco-friendly feeder from half an orange, make a classic feeder from a plastic bottle, or coat pinecones with peanut butter)',
+                    'where' => 1,
+                    'budget' => '$$',
+                    'whatKindOfWeatherIsSuitable' => 'Any',
+                    'forWhom' => 'For friends,For the family',
+                    'users_id' => $userId,
+                ],
             ]);
             if ($db->transStatus() === false)
             {
