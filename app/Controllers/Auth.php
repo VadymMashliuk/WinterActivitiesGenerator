@@ -419,6 +419,30 @@ class Auth extends BaseController
                     'forWhom' => 'For a couple,For friends',
                     'users_id' => $userId,
                 ],
+                [
+                    'description' => 'Visit an indoor amusement park (some trampoline parks may require non-slip socks for both children and accompanying adults; admission may be restricted to ages 7 and up, and visitors under 14 may need to be accompanied by an adult)',
+                    'where' => 1,
+                    'budget' => '$$$',
+                    'whatKindOfWeatherIsSuitable' => 'Any',
+                    'forWhom' => 'For friends,For the family',
+                    'users_id' => $userId,
+                ],
+                [
+                    'description' => 'Organize a phone-free day featuring various activities (hide your phone in the morning and make breakfast; take a walk in nature while making notes on paper; engage in a hands-on hobby of your choice; in the evening, prepare dinner and play board games)',
+                    'where' => 1,
+                    'budget' => '$$',
+                    'whatKindOfWeatherIsSuitable' => 'Any',
+                    'forWhom' => 'For a couple,For friends,For the family',
+                    'users_id' => $userId,
+                ],
+                [
+                    'description' => 'Go to a country cottage with a fireplace (check if firewood is available on-site; plan the winter drive; bring along warm wool socks, board games, marshmallows or chestnuts to roast by the fire, and your favourite food)',
+                    'where' => 1,
+                    'budget' => '$$$$$',
+                    'whatKindOfWeatherIsSuitable' => 'Snow, frost',
+                    'forWhom' => 'For a couple,For friends,For the family',
+                    'users_id' => $userId,
+                ],
             ]);
             if ($db->transStatus() === false)
             {
