@@ -2,6 +2,8 @@
 
 namespace App\Controllers;
 
+use App\Models\Idea;
+
 class Home extends BaseController
 {
     public function index()
@@ -11,7 +13,11 @@ class Home extends BaseController
         {
             return redirect()->to('/auth');
         }
-        return view('home');
+        $db = \Config\Database::connect();
+        $ideaModel = new Idea();
+        $ideas = $ideaModel->where('users_id', session()->get('user_id'))
+        ->findAll();
+        return view('home', $ideas);
     }
     public function registrationForm()
     {
